@@ -3,6 +3,7 @@ columns:
   - title: Product
     items:
       - {title: Pricing, url: /pricing/}
+      - {title: Download, url: /download/}
   - title: Company
     items:
       - {title: Privacy, url: /privacy/}
