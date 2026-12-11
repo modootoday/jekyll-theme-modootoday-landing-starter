@@ -8,6 +8,7 @@ hero:
   text: Each section below is a plain Markdown list or paragraph that the theme lays out.
   actions:
     - {label: See pricing, url: /pricing/}
+    - {label: Download, url: /download/}
 sections:
   - {c: features, name: features, cols: 3}
   - {c: cta, name: start, bleed: true}

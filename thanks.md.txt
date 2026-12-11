@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: thanks.md
+permalink: /thanks/index.md
+---
