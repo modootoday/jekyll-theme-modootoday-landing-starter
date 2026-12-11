@@ -2,7 +2,7 @@
 
 A neutral example landing site for jekyll-theme-modootoday.
 
-A landing starter for [jekyll-theme-modootoday](https://github.com/modootoday/jekyll-theme-modootoday) 1.8.2. Pages are plain GitHub Markdown; the theme's layouts, includes and CSS style them.
+A landing starter for [jekyll-theme-modootoday](https://github.com/modootoday/jekyll-theme-modootoday) 1.9.0. Pages are plain GitHub Markdown; the theme's layouts, includes and CSS style them.
 
 Live demo: <https://modootoday.github.io/jekyll-theme-modootoday-landing-starter/>
 
@@ -18,7 +18,7 @@ The demo is this repository's own Pages site. Its build merges `_config.demo.yml
 
 ## Stack
 
-The theme loads with `remote_theme: modootoday/jekyll-theme-modootoday@v1.8.2`, and the workflow builds the site with the same builder image as classic GitHub Pages, so no plugin outside the GitHub Pages list runs. To upgrade, change the tag in `_config.yml` and the version in `Gemfile`.
+The theme loads with `remote_theme: modootoday/jekyll-theme-modootoday@v1.9.0`, and the workflow builds the site with the same builder image as classic GitHub Pages, so no plugin outside the GitHub Pages list runs. To upgrade, change the tag in `_config.yml` and the version in `Gemfile`.
 
 ## Run it locally
 
