@@ -9,9 +9,6 @@ hero:
   actions:
     - {label: See pricing, url: /pricing/}
     - {label: Download, url: /download/}
-sections:
-  - {c: features, name: features, cols: 3}
-  - {c: cta, name: start, bleed: true}
 ---
 ## Features
 
