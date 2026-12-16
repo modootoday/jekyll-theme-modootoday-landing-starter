@@ -9,6 +9,8 @@ kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
 exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
+  # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
+  preset: product
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
 defaults:
