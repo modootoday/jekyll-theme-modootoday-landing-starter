@@ -5,7 +5,7 @@ layout: home
 pagination: false
 hero:
   title: Publish a product page from Markdown
-  text: Each section below is a plain Markdown list or paragraph that the theme lays out.
+  text: Write your product page in Markdown and put it online with GitHub Pages, with pricing, downloads and a privacy page included.
   actions:
     - {label: See pricing, url: /pricing/}
     - {label: Download, url: /download/}
