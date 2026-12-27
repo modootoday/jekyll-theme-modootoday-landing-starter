@@ -15,6 +15,7 @@ modootoday:
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
   csp: strict
+  css: compact
   schema: {strict: true}
   og_image: {path: /assets/images/og.webp, alt: "Example Product — Fast, dependable static tooling", width: 1200, height: 630}
   search: {palette: true}
