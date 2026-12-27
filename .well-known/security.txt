@@ -1,0 +1,7 @@
+---
+layout: security-txt
+permalink: /.well-known/security.txt
+contact: https://github.com/modootoday/jekyll-theme-modootoday-landing-starter/issues
+expires: 2027-12-31T00:00:00Z
+preferred_languages: en
+---
