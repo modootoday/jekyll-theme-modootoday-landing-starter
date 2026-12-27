@@ -1,0 +1,6 @@
+---
+layout: robots
+ai: allow-all
+content_signal: {ai_train: "no", search: "yes", ai_input: "yes"}
+sitemaps: [/sitemap.xml]
+---

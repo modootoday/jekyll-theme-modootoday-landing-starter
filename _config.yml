@@ -1,5 +1,5 @@
 title: Example Product
-description: A neutral example landing site for jekyll-theme-modootoday.
+description: Fast, dependable static tooling published from plain Markdown on GitHub Pages.
 lang: en
 remote_theme: modootoday/jekyll-theme-modootoday@v2.12.0
 plugins: [jekyll-remote-theme, jekyll-sitemap]
@@ -8,10 +8,22 @@ sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); 
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
 exclude: [Gemfile, Gemfile.lock, README.md]
+include: [.well-known]
 modootoday:
   # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
   preset: product
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  csp: strict
+  schema: {strict: true}
+  og_image: {path: /assets/images/og.webp, alt: "Example Product — Fast, dependable static tooling", width: 1200, height: 630}
+  search: {palette: true}
+  pwa: {enabled: true, short_name: "Example"}
+  print: true
+  doc_reading_time: true
+  link_preview: true
+  page_actions: {open_in: [claude, chatgpt]}
+  scripts:
+    orbit: {src: /assets/js/hero/orbit.js, css: /assets/css/orbit.css}
 defaults:
   - {scope: {path: ""}, values: {layout: doc}}
