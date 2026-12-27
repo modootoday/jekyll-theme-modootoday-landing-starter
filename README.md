@@ -2,7 +2,7 @@
 
 A neutral example landing site for jekyll-theme-modootoday.
 
-A landing starter for [jekyll-theme-modootoday](https://github.com/modootoday/jekyll-theme-modootoday) 2.11.2. Pages are plain GitHub Markdown; the theme's layouts, includes and CSS style them.
+A landing starter for [jekyll-theme-modootoday](https://github.com/modootoday/jekyll-theme-modootoday) 2.12.0. Pages are plain GitHub Markdown; the theme's layouts, includes and CSS style them.
 
 Live demo: <https://modootoday.github.io/jekyll-theme-modootoday-landing-starter/>
 
@@ -18,7 +18,7 @@ The demo is this repository's own Pages site. Its build merges `_config.demo.yml
 
 ## Stack
 
-The theme loads with `remote_theme: modootoday/jekyll-theme-modootoday@v2.11.2`, and the workflow builds the site with the same builder image as classic GitHub Pages, so no plugin outside the GitHub Pages list runs. To upgrade, change the tag in `_config.yml` and the version in `Gemfile`.
+The theme loads with `remote_theme: modootoday/jekyll-theme-modootoday@v2.12.0`, and the workflow builds the site with the same builder image as classic GitHub Pages, so no plugin outside the GitHub Pages list runs. To upgrade, change the tag in `_config.yml` and the version in `Gemfile`.
 
 ## Run it locally
 
@@ -29,9 +29,38 @@ bundle exec jekyll serve
 
 `jekyll serve` downloads the theme from GitHub (remote_theme), so it needs a network connection. The `Gemfile` also installs the theme gem for its two commands.
 
-## Add or rename a page
+## Included features
 
-Every page has a Markdown twin at `<page>/index.md`. GitHub Pages runs no plugin that writes it, so each page has a small stub file beside it. After you add, rename or delete a page, write the stubs and check the site:
+| Feature | Setting |
+|---|---|
+| `preset` | `product` |
+| `csp` | `default` |
+| `schema.strict` | `off` |
+| `search` | `builtin` |
+| `pwa` | `off` |
+| `print` | `off` |
+| `feeds` | `auto` |
+| `.well-known` | `off` |
+| `languages` | `en` |
+
+## 5-minute launch checklist
+
+1. Set your production `url` in `_config.yml` (and add `CNAME` if using a custom domain).
+2. Replace the brand logo, favicon, and `og_image` social card under `assets/images/`.
+3. Update `.well-known/security.txt` contact and `Expires` date (or add one if absent).
+4. Optionally configure edge CSP and Markdown-negotiation response headers on your host.
+
+## Customization map
+
+- `_config.yml` — site identity, `url`, `modootoday` feature flags, and `include:` entries.
+- `_data/nav/` — header (`main.yml`) and footer (`footer.yml`) menus, plus per-language overrides.
+- `_data/i18n/` — site-specific interface string overrides.
+- `assets/images/` — logo, favicon, social cards, and page media.
+- `.well-known/` — discovery files such as `security.txt` and agent metadata.
+
+## Local verification
+
+Every page has a Markdown twin at `<page>/index.md`. After adding, renaming or deleting a page, sync stubs, build and check:
 
 ```sh
 bundle exec modootoday-stubs . --twins --write
